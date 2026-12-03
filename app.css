@@ -432,3 +432,13 @@ img.mascot{object-fit:contain;-webkit-user-drag:none;user-select:none}
 .node[aria-expanded=true]{transform:translateY(6px);box-shadow:0 1px 0 var(--ud)}
 .node.lock[aria-expanded=true]{box-shadow:0 1px 0 var(--line-d)}
 @media (min-width:1024px){.pop{margin-left:calc(-150px - var(--x,0px) * 1.15);left:50%;transform-origin:50% 0}.pop::before{left:calc(50% + var(--x,0px) * 1.15)}}
+
+/* Judge round 7 fixes: chunky Kamus tiles, readable banner text */
+.c-accordion{border:0;display:flex;flex-direction:column;gap:12px;max-width:none}
+.c-accordion details{border:2px solid var(--line);border-radius:16px;box-shadow:0 4px 0 var(--line);background:#fff;padding:0 16px}
+.c-accordion details[open]{border-color:var(--blue-b);box-shadow:0 4px 0 var(--blue-b)}
+.c-accordion summary{padding:16px 0;font-size:17px;font-weight:900}
+.c-accordion summary span{display:grid;place-items:center;width:32px;height:32px;border-radius:10px;background:var(--soft);color:var(--blue-d);font-size:18px;transition:transform .2s}
+.c-accordion details[open] summary span{transform:rotate(180deg)}
+.c-accordion details>div p{margin:0 0 16px;color:var(--mut);font-weight:700}
+.c0 .unit{--uc:#e8622c;--ud:#c44a17}.c1 .unit{--uc:#4fa800;--ud:#3f8700}
