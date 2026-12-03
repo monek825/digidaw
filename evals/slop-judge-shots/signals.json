@@ -1,5 +1,5 @@
 {
- "target": "https://monek825.github.io/digidaw/",
+ "target": "http://localhost:4192/",
  "1440": {
   "title": "digidaw \u2014 belajar atur uang",
   "lang": "id",
@@ -9,12 +9,11 @@
    "Nunito"
   ],
   "radiusScale": {
-   "16px": 15,
+   "16px": 21,
    "14px": 9,
-   "50%": 12,
-   "24px": 4,
+   "50%": 24,
    "12px": 1,
-   "8px": 2,
+   "24px": 4,
    "9px": 1
   },
   "gradientCount": 0,
@@ -33,7 +32,7 @@
     "id": null,
     "cls": "side-col",
     "y": 0,
-    "h": 661,
+    "h": 631,
     "bg": "rgba(0, 0, 0, 0)",
     "bgImage": "none",
     "headings": [
@@ -86,7 +85,7 @@
       "eyebrow": null
      }
     ],
-    "words": 33,
+    "words": 37,
     "emojiInText": false,
     "slopPhrases": [],
     "bigNumbers": 0,
@@ -100,7 +99,7 @@
     "id": null,
     "cls": "ugroup c0",
     "y": 24,
-    "h": 529,
+    "h": 875,
     "bg": "rgba(0, 0, 0, 0)",
     "bgImage": "none",
     "headings": [
@@ -117,49 +116,7 @@
       "eyebrow": null
      }
     ],
-    "words": 6,
-    "emojiInText": false,
-    "slopPhrases": [],
-    "bigNumbers": 0,
-    "stars": 0,
-    "media": [
-     {
-      "tag": "svg",
-      "w": 96,
-      "src": ""
-     },
-     {
-      "tag": "img",
-      "w": 128,
-      "src": "https://monek825.github.io/digidaw/assets/mascots/koko-cheer.webp"
-     }
-    ],
-    "deadLinks": 0
-   },
-   {
-    "i": 2,
-    "tag": "section",
-    "id": null,
-    "cls": "ugroup c1",
-    "y": 569,
-    "h": 581,
-    "bg": "rgba(0, 0, 0, 0)",
-    "bgImage": "none",
-    "headings": [
-     {
-      "tag": "H2",
-      "text": "Unit 2",
-      "px": 24,
-      "weight": "900",
-      "family": "Nunito",
-      "align": "start",
-      "tracking": "normal",
-      "lh": "33.6px",
-      "gradientText": false,
-      "eyebrow": null
-     }
-    ],
-    "words": 6,
+    "words": 7,
     "emojiInText": false,
     "slopPhrases": [],
     "bigNumbers": 0,
@@ -178,7 +135,49 @@
      {
       "tag": "img",
       "w": 128,
-      "src": "https://monek825.github.io/digidaw/assets/mascots/dawi-body.webp"
+      "src": "http://localhost:4192/assets/mascots/koko-body.webp"
+     }
+    ],
+    "deadLinks": 0
+   },
+   {
+    "i": 2,
+    "tag": "section",
+    "id": null,
+    "cls": "ugroup c1",
+    "y": 915,
+    "h": 787,
+    "bg": "rgba(0, 0, 0, 0)",
+    "bgImage": "none",
+    "headings": [
+     {
+      "tag": "H2",
+      "text": "Unit 2",
+      "px": 24,
+      "weight": "900",
+      "family": "Nunito",
+      "align": "start",
+      "tracking": "normal",
+      "lh": "33.6px",
+      "gradientText": false,
+      "eyebrow": null
+     }
+    ],
+    "words": 5,
+    "emojiInText": false,
+    "slopPhrases": [],
+    "bigNumbers": 0,
+    "stars": 0,
+    "media": [
+     {
+      "tag": "svg",
+      "w": 96,
+      "src": ""
+     },
+     {
+      "tag": "img",
+      "w": 128,
+      "src": "http://localhost:4192/assets/mascots/dawi-body.webp"
      }
     ],
     "deadLinks": 0
@@ -188,8 +187,8 @@
     "tag": "section",
     "id": null,
     "cls": "ugroup c2",
-    "y": 1167,
-    "h": 529,
+    "y": 1719,
+    "h": 787,
     "bg": "rgba(0, 0, 0, 0)",
     "bgImage": "none",
     "headings": [
@@ -220,7 +219,7 @@
      {
       "tag": "img",
       "w": 128,
-      "src": "https://monek825.github.io/digidaw/assets/mascots/dompi-body.webp"
+      "src": "http://localhost:4192/assets/mascots/dompi-body.webp"
      }
     ],
     "deadLinks": 0
@@ -230,8 +229,8 @@
     "tag": "section",
     "id": null,
     "cls": "ugroup c3",
-    "y": 1712,
-    "h": 529,
+    "y": 2522,
+    "h": 787,
     "bg": "rgba(0, 0, 0, 0)",
     "bgImage": "none",
     "headings": [
@@ -262,7 +261,7 @@
      {
       "tag": "img",
       "w": 128,
-      "src": "https://monek825.github.io/digidaw/assets/mascots/gembok-body.webp"
+      "src": "http://localhost:4192/assets/mascots/gembok-body.webp"
      }
     ],
     "deadLinks": 0
@@ -272,8 +271,8 @@
     "tag": "section",
     "id": null,
     "cls": "c-accordion",
-    "y": 2310,
-    "h": 475,
+    "y": 3378,
+    "h": 466,
     "bg": "rgba(0, 0, 0, 0)",
     "bgImage": "none",
     "headings": [],
@@ -304,34 +303,32 @@
     },
     {
      "i": 2,
-     "text": "Cerita: Atur uang saku, selesai",
-     "hoverChanges": false,
-     "before": "none | rgb(255, 122, 69) | rgb(255, 255, 255) | rgb(224, 86, 28) 0px 7px 0px 0px | rgb(255, 255, 255) | none | 1",
-     "after": "none | rgb(255, 122, 69) | rgb(255, 255, 255) | rgb(224, 86, 28) 0px 7px 0px 0px | rgb(255, 255, 255) | none | 1"
+     "text": "Kasus: Kasus: Uang saku Bima, berikutnya",
+     "error": "Locator.scroll_into_view_if_needed: Timeout 797ms exceeded.\nCall log:\n  - attemp"
     },
     {
      "i": 3,
-     "text": "Latihan berat: Harga bisa naik, selesai",
+     "text": "Latihan: Atur uang saku, terkunci",
      "hoverChanges": false,
-     "before": "none | rgb(255, 122, 69) | rgb(255, 255, 255) | rgb(224, 86, 28) 0px 7px 0px 0px | rgb(255, 255, 255) | none | 1",
-     "after": "none | rgb(255, 122, 69) | rgb(255, 255, 255) | rgb(224, 86, 28) 0px 7px 0px 0px | rgb(255, 255, 255) | none | 1"
+     "before": "none | rgb(229, 229, 229) | rgb(175, 175, 175) | rgb(206, 206, 206) 0px 7px 0px 0px | rgb(175, 175, 175) | none | 1",
+     "after": "none | rgb(229, 229, 229) | rgb(175, 175, 175) | rgb(206, 206, 206) 0px 7px 0px 0px | rgb(175, 175, 175) | none | 1"
     },
     {
      "i": 4,
-     "text": "Buka peti hadiah, +5 XP",
+     "text": "Latihan: Urutan prioritas, terkunci",
      "hoverChanges": false,
-     "before": "matrix(1, 0, 0, 1, 0, 0) | rgba(0, 0, 0, 0) | rgb(60, 60, 60) | none | rgb(60, 60, 60) | none | 1",
-     "after": "matrix(1, 0, 0, 1, 0, 0) | rgba(0, 0, 0, 0) | rgb(60, 60, 60) | none | rgb(60, 60, 60) | none | 1"
+     "before": "none | rgb(229, 229, 229) | rgb(175, 175, 175) | rgb(206, 206, 206) 0px 7px 0px 0px | rgb(175, 175, 175) | none | 1",
+     "after": "none | rgb(229, 229, 229) | rgb(175, 175, 175) | rgb(206, 206, 206) 0px 7px 0px 0px | rgb(175, 175, 175) | none | 1"
     },
     {
      "i": 5,
-     "text": "Sapa Koko",
+     "text": "Kasus: Kasus: Bakso langganan Sari, terk",
      "hoverChanges": false,
-     "before": "none | rgba(0, 0, 0, 0) | rgb(60, 60, 60) | none | rgb(60, 60, 60) | none | 1",
-     "after": "none | rgba(0, 0, 0, 0) | rgb(60, 60, 60) | none | rgb(60, 60, 60) | none | 1"
+     "before": "none | rgb(229, 229, 229) | rgb(175, 175, 175) | rgb(206, 206, 206) 0px 7px 0px 0px | rgb(175, 175, 175) | none | 1",
+     "after": "none | rgb(229, 229, 229) | rgb(175, 175, 175) | rgb(206, 206, 206) 0px 7px 0px 0px | rgb(175, 175, 175) | none | 1"
     },
     {
-     "summary": "6/6 hover states measured"
+     "summary": "5/6 hover states measured"
     }
    ],
    "firstTabFocus": {
@@ -351,11 +348,11 @@
    "Nunito"
   ],
   "radiusScale": {
-   "16px": 10,
+   "16px": 15,
    "14px": 9,
-   "50%": 12,
-   "24px": 4,
-   "12px": 1
+   "50%": 24,
+   "12px": 1,
+   "24px": 4
   },
   "gradientCount": 0,
   "gradientSamples": [],
@@ -391,7 +388,7 @@
     "id": null,
     "cls": "ugroup c0",
     "y": 76,
-    "h": 515,
+    "h": 861,
     "bg": "rgba(0, 0, 0, 0)",
     "bgImage": "none",
     "headings": [
@@ -408,49 +405,7 @@
       "eyebrow": null
      }
     ],
-    "words": 5,
-    "emojiInText": false,
-    "slopPhrases": [],
-    "bigNumbers": 0,
-    "stars": 0,
-    "media": [
-     {
-      "tag": "svg",
-      "w": 96,
-      "src": ""
-     },
-     {
-      "tag": "img",
-      "w": 128,
-      "src": "https://monek825.github.io/digidaw/assets/mascots/koko-cheer.webp"
-     }
-    ],
-    "deadLinks": 0
-   },
-   {
-    "i": 2,
-    "tag": "section",
-    "id": null,
-    "cls": "ugroup c1",
-    "y": 607,
-    "h": 567,
-    "bg": "rgba(0, 0, 0, 0)",
-    "bgImage": "none",
-    "headings": [
-     {
-      "tag": "H2",
-      "text": "Unit 2",
-      "px": 22,
-      "weight": "900",
-      "family": "Nunito",
-      "align": "start",
-      "tracking": "normal",
-      "lh": "30.8px",
-      "gradientText": false,
-      "eyebrow": null
-     }
-    ],
-    "words": 5,
+    "words": 6,
     "emojiInText": false,
     "slopPhrases": [],
     "bigNumbers": 0,
@@ -469,7 +424,49 @@
      {
       "tag": "img",
       "w": 128,
-      "src": "https://monek825.github.io/digidaw/assets/mascots/dawi-body.webp"
+      "src": "http://localhost:4192/assets/mascots/koko-body.webp"
+     }
+    ],
+    "deadLinks": 0
+   },
+   {
+    "i": 2,
+    "tag": "section",
+    "id": null,
+    "cls": "ugroup c1",
+    "y": 953,
+    "h": 773,
+    "bg": "rgba(0, 0, 0, 0)",
+    "bgImage": "none",
+    "headings": [
+     {
+      "tag": "H2",
+      "text": "Unit 2",
+      "px": 22,
+      "weight": "900",
+      "family": "Nunito",
+      "align": "start",
+      "tracking": "normal",
+      "lh": "30.8px",
+      "gradientText": false,
+      "eyebrow": null
+     }
+    ],
+    "words": 4,
+    "emojiInText": false,
+    "slopPhrases": [],
+    "bigNumbers": 0,
+    "stars": 0,
+    "media": [
+     {
+      "tag": "svg",
+      "w": 96,
+      "src": ""
+     },
+     {
+      "tag": "img",
+      "w": 128,
+      "src": "http://localhost:4192/assets/mascots/dawi-body.webp"
      }
     ],
     "deadLinks": 0
@@ -479,8 +476,8 @@
     "tag": "section",
     "id": null,
     "cls": "ugroup c2",
-    "y": 1190,
-    "h": 515,
+    "y": 1742,
+    "h": 773,
     "bg": "rgba(0, 0, 0, 0)",
     "bgImage": "none",
     "headings": [
@@ -511,7 +508,7 @@
      {
       "tag": "img",
       "w": 128,
-      "src": "https://monek825.github.io/digidaw/assets/mascots/dompi-body.webp"
+      "src": "http://localhost:4192/assets/mascots/dompi-body.webp"
      }
     ],
     "deadLinks": 0
@@ -521,8 +518,8 @@
     "tag": "section",
     "id": null,
     "cls": "ugroup c3",
-    "y": 1722,
-    "h": 515,
+    "y": 2532,
+    "h": 773,
     "bg": "rgba(0, 0, 0, 0)",
     "bgImage": "none",
     "headings": [
@@ -553,7 +550,7 @@
      {
       "tag": "img",
       "w": 128,
-      "src": "https://monek825.github.io/digidaw/assets/mascots/gembok-body.webp"
+      "src": "http://localhost:4192/assets/mascots/gembok-body.webp"
      }
     ],
     "deadLinks": 0
@@ -563,8 +560,8 @@
     "tag": "section",
     "id": null,
     "cls": "c-accordion",
-    "y": 2322,
-    "h": 475,
+    "y": 3374,
+    "h": 466,
     "bg": "rgba(0, 0, 0, 0)",
     "bgImage": "none",
     "headings": [],

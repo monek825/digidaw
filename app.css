@@ -468,3 +468,19 @@ img.mascot{object-fit:contain;-webkit-user-drag:none;user-select:none}
 .case-lines .bubble:not(:first-child)::before,.case-lines .bubble:not(:first-child)::after{display:none}
 .facts~.lfoot{position:sticky;bottom:0;background:var(--bg);padding:12px 0 calc(8px + env(safe-area-inset-bottom));margin-top:auto;z-index:2}
 .node-wrap:has(.start-tip):not(:first-child){margin-top:66px}
+
+/* Judge round 8 fixes */
+.c-accordion{padding:0}
+.c-accordion summary span svg.lucide{width:20px;height:20px;stroke-width:3}
+.facts~.lfoot{margin-left:0;margin-right:0;padding:12px 0 calc(8px + env(safe-area-inset-bottom))}
+.facts div:first-child{background:none}
+.c2 .unit{--uc:#1899d6;--ud:#1279ab}
+.opt .key{color:#777}
+.case-mini summary{display:flex;align-items:center;justify-content:space-between}
+.case-mini summary::after{content:"";width:10px;height:10px;border-right:3px solid currentColor;border-bottom:3px solid currentColor;transform:rotate(45deg) translate(-2px,-2px);transition:transform .2s}
+.case-mini[open] summary::after{transform:rotate(-135deg)}
+@media (max-width:479px){
+  .case{flex-direction:column;gap:10px}
+  .case .mascot{position:static;width:64px;height:64px}
+  .case-lines .bubble::before,.case-lines .bubble::after{display:none}
+}

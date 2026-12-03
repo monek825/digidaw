@@ -147,7 +147,7 @@
         <div class="path">${nodes}${chest}
           <button class="side-m" data-hop="${UNIT_MASCOT[ui]}" style="${side}" aria-label="Sapa ${MASCOTS[UNIT_MASCOT[ui]].name}">${M(UNIT_MASCOT[ui], unitDone ? 'cheer' : 'body', 128, 'idle')}</button></div></section>`;
     }).join('');
-    const glossary = GLOSSARY.map(([t, d]) => `<details name="kamus"><summary>${esc(t)}<span aria-hidden="true">⌄</span></summary><div><p>${esc(d)}</p></div></details>`).join('');
+    const glossary = GLOSSARY.map(([t, d]) => `<details name="kamus"><summary>${esc(t)}<span aria-hidden="true"><i data-lucide="chevron-down"></i></span></summary><div><p>${esc(d)}</p></div></details>`).join('');
     return `
       ${units}
       <button class="jump" data-jump hidden aria-label="Ke pelajaran berikutnya"><i data-lucide="arrow-down"></i></button>
