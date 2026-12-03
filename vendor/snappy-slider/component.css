@@ -1,0 +1,45 @@
+/*
+Plan a service visit
+Source: /Users/Shared/second-brain/memory/prompt-snappy-slider.md
+Paste: see snippet.html for the complete minimal markup and local stylesheet/script tags.
+Paste snippet (component markup only; no demo-page shell):
+<link rel="stylesheet" href="component.css">
+<script src="component.js" defer></script>
+<form class="c-snappy-slider" data-c-snappy-slider data-presets="1,2,4,6,8,10,12" data-snap="0.35" aria-label="Visit planning example">
+<div class="c-snappy-slider__head"><label for="units-range">Units to service</label><label class="c-snappy-slider__value"><input id="units-number" type="number" min="1" max="12" step="0.1" value="4" aria-label="Number of units"> units</label></div>
+<div class="c-snappy-slider__rail"><input id="units-range" type="range" min="1" max="12" step="0.1" value="4" list="unit-presets"><datalist id="unit-presets"><option value="1"></option><option value="2"></option><option value="4"></option><option value="6"></option><option value="8"></option><option value="10"></option><option value="12"></option></datalist><div class="c-snappy-slider__marks" data-marks aria-hidden="true"></div><output class="c-snappy-slider__thumb" data-value for="units-range">4</output></div>
+<p class="c-snappy-slider__hint">Drag near a mark to snap. Type a value for finer control.</p><button type="reset">Reset to 4 units</button>
+</form>
+Data attributes: data-presets="1,2,4,6,8,10,12", data-snap="0.35" in value units. Native min/max/step/value define bounds, increment and reset. The script assigns unique range, number and datalist IDs per instance.
+Mobile/touch: Native range drag and number entry; 44px inputs. Presets magnetise only pointer input.
+Keyboard: Native range arrows, Home/End and number spin controls; typing stays precise, Enter commits; visible reset button.
+Reduced motion: static composition; controls remain fully usable, transitions disabled.
+Lifecycle: scripts auto-init all matching roots, including inserted roots; removal/pagehide
+aborts listeners and disconnects observers. Changing motion preference remounts safely.
+*/
+.c-snappy-slider{box-sizing:border-box;min-width:0;max-width:100%;color:var(--ink,#111);font-family:var(--display,system-ui);line-height:1.5}
+.c-snappy-slider *,.c-snappy-slider *::before,.c-snappy-slider *::after{box-sizing:border-box}
+.c-snappy-slider img{display:block;max-width:100%}
+.c-snappy-slider button,.c-snappy-slider input{font:inherit;color:inherit}
+.c-snappy-slider button{cursor:pointer}
+.c-snappy-slider [hidden]{display:none!important}
+.c-snappy-slider :focus-visible{outline:2px solid var(--accent,#3ba3ef);outline-offset:4px}
+.c-snappy-slider{max-width:640px;padding:40px;background:#fff;border:1px solid #dededa;border-radius:var(--radius,24px)}
+.c-snappy-slider .c-snappy-slider__head{display:flex;align-items:center;justify-content:space-between;gap:16px;margin-bottom:18px}
+.c-snappy-slider .c-snappy-slider__head>label{font-size:14px}
+.c-snappy-slider .c-snappy-slider__value{display:flex;align-items:center;gap:6px;background:var(--paper,#f4f4f1);padding:0 10px;border-radius:6px;white-space:nowrap}
+.c-snappy-slider input[type=number]{width:68px;min-height:44px;text-align:right;border:0;background:transparent;font-variant-numeric:tabular-nums}
+.c-snappy-slider .c-snappy-slider__rail{position:relative;margin:0 10px 48px}
+.c-snappy-slider input[type=range]{display:block;appearance:none;width:100%;height:44px;margin:0;background:transparent;cursor:ew-resize;position:relative;z-index:2}
+.c-snappy-slider input[type=range]::-webkit-slider-runnable-track{height:6px;border-radius:3px;background:linear-gradient(to right,var(--accent,#3ba3ef) var(--ss-fill,27.27%),#e4e6e8 var(--ss-fill,27.27%))}
+.c-snappy-slider input[type=range]::-moz-range-track{height:6px;border-radius:3px;background:linear-gradient(to right,var(--accent,#3ba3ef) var(--ss-fill,27.27%),#e4e6e8 var(--ss-fill,27.27%))}
+.c-snappy-slider input[type=range]::-webkit-slider-thumb{appearance:none;width:12px;height:18px;background:var(--accent,#3ba3ef);border:2px solid white;border-radius:3px;margin-top:-6px;box-shadow:0 1px 3px #0003}
+.c-snappy-slider input[type=range]::-moz-range-thumb{width:10px;height:16px;background:var(--accent,#3ba3ef);border:2px solid white;border-radius:3px}
+.c-snappy-slider .c-snappy-slider__marks{position:absolute;inset:19px 6px auto;height:6px;pointer-events:none;z-index:3}
+.c-snappy-slider .c-snappy-slider__marks span{position:absolute;width:1px;height:6px;background:#fff9}
+.c-snappy-slider .c-snappy-slider__thumb{position:absolute;top:40px;left:clamp(8px,var(--ss-fill,27.27%),calc(100% - 8px));transform:translateX(-50%);font-size:12px;pointer-events:none;font-variant-numeric:tabular-nums}
+.c-snappy-slider .c-snappy-slider__thumb::before{content:"";position:absolute;left:50%;top:-12px;transform:translateX(-50%);border:4px solid transparent;border-bottom-color:var(--accent,#3ba3ef)}
+.c-snappy-slider .c-snappy-slider__hint{font-size:13px;color:#626360;margin:0 0 22px}
+.c-snappy-slider button{background:transparent;min-height:44px;padding:8px 18px;border:1px solid #ccc;border-radius:999px;font-size:13px}
+@media(max-width:600px){.c-snappy-slider{padding:28px 20px}.c-snappy-slider .c-snappy-slider__head{gap:8px}.c-snappy-slider .c-snappy-slider__value{font-size:13px}}
+@media(prefers-reduced-motion:reduce){.c-snappy-slider,.c-snappy-slider *,.c-snappy-slider *::before,.c-snappy-slider *::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}

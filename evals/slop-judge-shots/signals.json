@@ -1,0 +1,614 @@
+{
+ "target": "http://localhost:4192/",
+ "1440": {
+  "title": "digidaw \u2014 belajar atur uang",
+  "lang": "id",
+  "viewport": 1440,
+  "overflowX": false,
+  "fontFamilies": [
+   "Nunito"
+  ],
+  "radiusScale": {
+   "16px": 16,
+   "14px": 9,
+   "50%": 12,
+   "24px": 4,
+   "12px": 1,
+   "8px": 2,
+   "9px": 1
+  },
+  "gradientCount": 0,
+  "gradientSamples": [],
+  "transitionAllCount": 0,
+  "uniformCardGrids": [],
+  "heroH1Centered": null,
+  "reducedMotionRule": true,
+  "aosLike": 0,
+  "maskFades": false,
+  "stockOrPlaceholder": [],
+  "sections": [
+   {
+    "i": 0,
+    "tag": "aside",
+    "id": null,
+    "cls": "side-col",
+    "y": 0,
+    "h": 661,
+    "bg": "rgba(0, 0, 0, 0)",
+    "bgImage": "none",
+    "headings": [
+     {
+      "tag": "H3",
+      "text": "Target nabung",
+      "px": 20,
+      "weight": "900",
+      "family": "Nunito",
+      "align": "start",
+      "tracking": "normal",
+      "lh": "28px",
+      "gradientText": false,
+      "eyebrow": null
+     },
+     {
+      "tag": "H3",
+      "text": "Ditawari pinjol?",
+      "px": 20,
+      "weight": "900",
+      "family": "Nunito",
+      "align": "start",
+      "tracking": "normal",
+      "lh": "28px",
+      "gradientText": false,
+      "eyebrow": null
+     },
+     {
+      "tag": "H3",
+      "text": "Misi harian",
+      "px": 20,
+      "weight": "900",
+      "family": "Nunito",
+      "align": "start",
+      "tracking": "normal",
+      "lh": "28px",
+      "gradientText": false,
+      "eyebrow": null
+     },
+     {
+      "tag": "H3",
+      "text": "Kumpulkan 20 XP hari ini",
+      "px": 20,
+      "weight": "900",
+      "family": "Nunito",
+      "align": "start",
+      "tracking": "normal",
+      "lh": "28px",
+      "gradientText": false,
+      "eyebrow": null
+     }
+    ],
+    "words": 33,
+    "emojiInText": false,
+    "slopPhrases": [],
+    "bigNumbers": 0,
+    "stars": 0,
+    "media": [],
+    "deadLinks": 0
+   },
+   {
+    "i": 1,
+    "tag": "section",
+    "id": null,
+    "cls": "ugroup c0",
+    "y": 24,
+    "h": 678,
+    "bg": "rgba(0, 0, 0, 0)",
+    "bgImage": "none",
+    "headings": [
+     {
+      "tag": "H2",
+      "text": "Unit 1",
+      "px": 24,
+      "weight": "900",
+      "family": "Nunito",
+      "align": "start",
+      "tracking": "normal",
+      "lh": "33.6px",
+      "gradientText": false,
+      "eyebrow": null
+     }
+    ],
+    "words": 15,
+    "emojiInText": false,
+    "slopPhrases": [],
+    "bigNumbers": 0,
+    "stars": 0,
+    "media": [
+     {
+      "tag": "svg",
+      "w": 96,
+      "src": ""
+     },
+     {
+      "tag": "img",
+      "w": 128,
+      "src": "http://localhost:4192/assets/mascots/koko-cheer.webp"
+     }
+    ],
+    "deadLinks": 0
+   },
+   {
+    "i": 2,
+    "tag": "section",
+    "id": null,
+    "cls": "ugroup c1",
+    "y": 718,
+    "h": 726,
+    "bg": "rgba(0, 0, 0, 0)",
+    "bgImage": "none",
+    "headings": [
+     {
+      "tag": "H2",
+      "text": "Unit 2",
+      "px": 24,
+      "weight": "900",
+      "family": "Nunito",
+      "align": "start",
+      "tracking": "normal",
+      "lh": "33.6px",
+      "gradientText": false,
+      "eyebrow": null
+     }
+    ],
+    "words": 14,
+    "emojiInText": false,
+    "slopPhrases": [],
+    "bigNumbers": 0,
+    "stars": 0,
+    "media": [
+     {
+      "tag": "svg",
+      "w": 108,
+      "src": ""
+     },
+     {
+      "tag": "svg",
+      "w": 96,
+      "src": ""
+     },
+     {
+      "tag": "img",
+      "w": 128,
+      "src": "http://localhost:4192/assets/mascots/dawi-body.webp"
+     }
+    ],
+    "deadLinks": 0
+   },
+   {
+    "i": 3,
+    "tag": "section",
+    "id": null,
+    "cls": "ugroup c2",
+    "y": 1460,
+    "h": 658,
+    "bg": "rgba(0, 0, 0, 0)",
+    "bgImage": "none",
+    "headings": [
+     {
+      "tag": "H2",
+      "text": "Unit 3",
+      "px": 24,
+      "weight": "900",
+      "family": "Nunito",
+      "align": "start",
+      "tracking": "normal",
+      "lh": "33.6px",
+      "gradientText": false,
+      "eyebrow": null
+     }
+    ],
+    "words": 12,
+    "emojiInText": false,
+    "slopPhrases": [],
+    "bigNumbers": 0,
+    "stars": 0,
+    "media": [
+     {
+      "tag": "svg",
+      "w": 96,
+      "src": ""
+     },
+     {
+      "tag": "img",
+      "w": 128,
+      "src": "http://localhost:4192/assets/mascots/dompi-body.webp"
+     }
+    ],
+    "deadLinks": 0
+   },
+   {
+    "i": 4,
+    "tag": "section",
+    "id": null,
+    "cls": "ugroup c3",
+    "y": 2134,
+    "h": 658,
+    "bg": "rgba(0, 0, 0, 0)",
+    "bgImage": "none",
+    "headings": [
+     {
+      "tag": "H2",
+      "text": "Unit 4",
+      "px": 24,
+      "weight": "900",
+      "family": "Nunito",
+      "align": "start",
+      "tracking": "normal",
+      "lh": "33.6px",
+      "gradientText": false,
+      "eyebrow": null
+     }
+    ],
+    "words": 14,
+    "emojiInText": false,
+    "slopPhrases": [],
+    "bigNumbers": 0,
+    "stars": 0,
+    "media": [
+     {
+      "tag": "svg",
+      "w": 96,
+      "src": ""
+     },
+     {
+      "tag": "img",
+      "w": 128,
+      "src": "http://localhost:4192/assets/mascots/gembok-body.webp"
+     }
+    ],
+    "deadLinks": 0
+   },
+   {
+    "i": 5,
+    "tag": "section",
+    "id": null,
+    "cls": "c-accordion",
+    "y": 2877,
+    "h": 475,
+    "bg": "rgba(0, 0, 0, 0)",
+    "bgImage": "none",
+    "headings": [],
+    "words": 13,
+    "emojiInText": false,
+    "slopPhrases": [],
+    "bigNumbers": 0,
+    "stars": 0,
+    "media": [],
+    "deadLinks": 0
+   }
+  ],
+  "interaction": {
+   "hover": [
+    {
+     "i": 0,
+     "text": "KAMUS",
+     "hoverChanges": false,
+     "before": "none | rgba(0, 0, 0, 0) | rgb(255, 255, 255) | rgba(0, 0, 0, 0.08) 0px 2px 0px 0px | rgba(255, 255, 255, 0.35) | none | 1",
+     "after": "none | rgba(0, 0, 0, 0) | rgb(255, 255, 255) | rgba(0, 0, 0, 0.08) 0px 2px 0px 0px | rgba(255, 255, 255, 0.35) | none | 1"
+    },
+    {
+     "i": 1,
+     "text": "Latihan: Kebutuhan vs keinginan, selesai",
+     "hoverChanges": false,
+     "before": "none | rgb(255, 122, 69) | rgb(255, 255, 255) | rgb(224, 86, 28) 0px 7px 0px 0px | rgb(255, 255, 255) | none | 1",
+     "after": "none | rgb(255, 122, 69) | rgb(255, 255, 255) | rgb(224, 86, 28) 0px 7px 0px 0px | rgb(255, 255, 255) | none | 1"
+    },
+    {
+     "i": 2,
+     "text": "Cerita: Atur uang saku, selesai, ulangi",
+     "hoverChanges": false,
+     "before": "none | rgb(255, 122, 69) | rgb(255, 255, 255) | rgb(224, 86, 28) 0px 7px 0px 0px | rgb(255, 255, 255) | none | 1",
+     "after": "none | rgb(255, 122, 69) | rgb(255, 255, 255) | rgb(224, 86, 28) 0px 7px 0px 0px | rgb(255, 255, 255) | none | 1"
+    },
+    {
+     "i": 3,
+     "text": "Latihan berat: Harga bisa naik, selesai,",
+     "hoverChanges": false,
+     "before": "none | rgb(255, 122, 69) | rgb(255, 255, 255) | rgb(224, 86, 28) 0px 7px 0px 0px | rgb(255, 255, 255) | none | 1",
+     "after": "none | rgb(255, 122, 69) | rgb(255, 255, 255) | rgb(224, 86, 28) 0px 7px 0px 0px | rgb(255, 255, 255) | none | 1"
+    },
+    {
+     "i": 4,
+     "text": "Buka peti hadiah, +5 XP",
+     "hoverChanges": false,
+     "before": "matrix(1, 0, 0, 1, 0, 0) | rgba(0, 0, 0, 0) | rgb(60, 60, 60) | none | rgb(60, 60, 60) | none | 1",
+     "after": "matrix(1, 0, 0, 1, 0, 0) | rgba(0, 0, 0, 0) | rgb(60, 60, 60) | none | rgb(60, 60, 60) | none | 1"
+    },
+    {
+     "i": 5,
+     "text": "Sapa Koko",
+     "hoverChanges": false,
+     "before": "none | rgba(0, 0, 0, 0) | rgb(60, 60, 60) | none | rgb(60, 60, 60) | none | 1",
+     "after": "none | rgba(0, 0, 0, 0) | rgb(60, 60, 60) | none | rgb(60, 60, 60) | none | 1"
+    },
+    {
+     "summary": "6/6 hover states measured"
+    }
+   ],
+   "firstTabFocus": {
+    "tag": "BUTTON",
+    "outline": "solid 3px",
+    "shadow": "rgba(0, 0, 0, 0.08) 0px 2px 0px 0px"
+   }
+  },
+  "dismissedOverlays": []
+ },
+ "375": {
+  "title": "digidaw \u2014 belajar atur uang",
+  "lang": "id",
+  "viewport": 375,
+  "overflowX": false,
+  "fontFamilies": [
+   "Nunito"
+  ],
+  "radiusScale": {
+   "16px": 11,
+   "9px": 1,
+   "14px": 9,
+   "50%": 12,
+   "24px": 4,
+   "12px": 1
+  },
+  "gradientCount": 0,
+  "gradientSamples": [],
+  "transitionAllCount": 0,
+  "uniformCardGrids": [],
+  "heroH1Centered": null,
+  "reducedMotionRule": true,
+  "aosLike": 0,
+  "maskFades": false,
+  "stockOrPlaceholder": [],
+  "sections": [
+   {
+    "i": 0,
+    "tag": "header",
+    "id": null,
+    "cls": "topbar",
+    "y": 0,
+    "h": 60,
+    "bg": "rgb(255, 255, 255)",
+    "bgImage": "none",
+    "headings": [],
+    "words": 3,
+    "emojiInText": false,
+    "slopPhrases": [],
+    "bigNumbers": 0,
+    "stars": 0,
+    "media": [],
+    "deadLinks": 0
+   },
+   {
+    "i": 1,
+    "tag": "section",
+    "id": null,
+    "cls": "vx-card quest m-only",
+    "y": 76,
+    "h": 100,
+    "bg": "rgb(255, 255, 255)",
+    "bgImage": "none",
+    "headings": [
+     {
+      "tag": "H3",
+      "text": "Kumpulkan 20 XP hari ini",
+      "px": 17,
+      "weight": "900",
+      "family": "Nunito",
+      "align": "start",
+      "tracking": "normal",
+      "lh": "23.8px",
+      "gradientText": false,
+      "eyebrow": null
+     }
+    ],
+    "words": 8,
+    "emojiInText": false,
+    "slopPhrases": [],
+    "bigNumbers": 0,
+    "stars": 0,
+    "media": [],
+    "deadLinks": 0
+   },
+   {
+    "i": 2,
+    "tag": "section",
+    "id": null,
+    "cls": "ugroup c0",
+    "y": 192,
+    "h": 652,
+    "bg": "rgba(0, 0, 0, 0)",
+    "bgImage": "none",
+    "headings": [
+     {
+      "tag": "H2",
+      "text": "Unit 1",
+      "px": 22,
+      "weight": "900",
+      "family": "Nunito",
+      "align": "start",
+      "tracking": "normal",
+      "lh": "30.8px",
+      "gradientText": false,
+      "eyebrow": null
+     }
+    ],
+    "words": 14,
+    "emojiInText": false,
+    "slopPhrases": [],
+    "bigNumbers": 0,
+    "stars": 0,
+    "media": [
+     {
+      "tag": "svg",
+      "w": 96,
+      "src": ""
+     },
+     {
+      "tag": "img",
+      "w": 128,
+      "src": "http://localhost:4192/assets/mascots/koko-cheer.webp"
+     }
+    ],
+    "deadLinks": 0
+   },
+   {
+    "i": 3,
+    "tag": "section",
+    "id": null,
+    "cls": "ugroup c1",
+    "y": 860,
+    "h": 700,
+    "bg": "rgba(0, 0, 0, 0)",
+    "bgImage": "none",
+    "headings": [
+     {
+      "tag": "H2",
+      "text": "Unit 2",
+      "px": 22,
+      "weight": "900",
+      "family": "Nunito",
+      "align": "start",
+      "tracking": "normal",
+      "lh": "30.8px",
+      "gradientText": false,
+      "eyebrow": null
+     }
+    ],
+    "words": 13,
+    "emojiInText": false,
+    "slopPhrases": [],
+    "bigNumbers": 0,
+    "stars": 0,
+    "media": [
+     {
+      "tag": "svg",
+      "w": 108,
+      "src": ""
+     },
+     {
+      "tag": "svg",
+      "w": 96,
+      "src": ""
+     },
+     {
+      "tag": "img",
+      "w": 128,
+      "src": "http://localhost:4192/assets/mascots/dawi-body.webp"
+     }
+    ],
+    "deadLinks": 0
+   },
+   {
+    "i": 4,
+    "tag": "section",
+    "id": null,
+    "cls": "ugroup c2",
+    "y": 1576,
+    "h": 632,
+    "bg": "rgba(0, 0, 0, 0)",
+    "bgImage": "none",
+    "headings": [
+     {
+      "tag": "H2",
+      "text": "Unit 3",
+      "px": 22,
+      "weight": "900",
+      "family": "Nunito",
+      "align": "start",
+      "tracking": "normal",
+      "lh": "30.8px",
+      "gradientText": false,
+      "eyebrow": null
+     }
+    ],
+    "words": 11,
+    "emojiInText": false,
+    "slopPhrases": [],
+    "bigNumbers": 0,
+    "stars": 0,
+    "media": [
+     {
+      "tag": "svg",
+      "w": 96,
+      "src": ""
+     },
+     {
+      "tag": "img",
+      "w": 128,
+      "src": "http://localhost:4192/assets/mascots/dompi-body.webp"
+     }
+    ],
+    "deadLinks": 0
+   },
+   {
+    "i": 5,
+    "tag": "section",
+    "id": null,
+    "cls": "ugroup c3",
+    "y": 2224,
+    "h": 632,
+    "bg": "rgba(0, 0, 0, 0)",
+    "bgImage": "none",
+    "headings": [
+     {
+      "tag": "H2",
+      "text": "Unit 4",
+      "px": 22,
+      "weight": "900",
+      "family": "Nunito",
+      "align": "start",
+      "tracking": "normal",
+      "lh": "30.8px",
+      "gradientText": false,
+      "eyebrow": null
+     }
+    ],
+    "words": 13,
+    "emojiInText": false,
+    "slopPhrases": [],
+    "bigNumbers": 0,
+    "stars": 0,
+    "media": [
+     {
+      "tag": "svg",
+      "w": 96,
+      "src": ""
+     },
+     {
+      "tag": "img",
+      "w": 128,
+      "src": "http://localhost:4192/assets/mascots/gembok-body.webp"
+     }
+    ],
+    "deadLinks": 0
+   },
+   {
+    "i": 6,
+    "tag": "section",
+    "id": null,
+    "cls": "c-accordion",
+    "y": 2940,
+    "h": 475,
+    "bg": "rgba(0, 0, 0, 0)",
+    "bgImage": "none",
+    "headings": [],
+    "words": 13,
+    "emojiInText": false,
+    "slopPhrases": [],
+    "bigNumbers": 0,
+    "stars": 0,
+    "media": [],
+    "deadLinks": 0
+   }
+  ],
+  "dismissedOverlays": []
+ }
+}

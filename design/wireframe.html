@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="id"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>digidaw — wireframe</title>
+<style>
+body{margin:0;background:#e9e9ec;font:13px/1.4 system-ui,sans-serif;color:#333;padding:24px 16px}
+h1{font-size:20px;margin:0 0 4px}p.lead{margin:0 0 20px;color:#666;max-width:70ch}
+.row{display:flex;gap:20px;overflow-x:auto;padding-bottom:16px}
+.ph{flex:none;width:300px;height:620px;background:#fff;border:2px solid #222;border-radius:34px;padding:14px 12px;display:flex;flex-direction:column;gap:8px;position:relative}
+.ph h2{position:absolute;top:-22px;left:8px;margin:0;font-size:12px;font-weight:600}
+.b{border:1.5px dashed #999;border-radius:12px;padding:8px;display:flex;align-items:center;justify-content:center;text-align:center;color:#666;background:#fafafa}
+.s{border-style:solid;background:#eee}.dark{background:#333;color:#fff;border-color:#333}
+.nav{margin-top:auto;height:48px;border-radius:24px}
+.path{flex:1;display:flex;flex-direction:column;align-items:center;gap:10px;justify-content:center}
+.dot{width:48px;height:48px;border-radius:50%;border:2px solid #999;display:grid;place-items:center;font-size:10px}
+.wrap{padding-top:22px}
+ul{margin:20px 0 0;padding-left:18px;max-width:80ch;color:#444}
+</style></head><body>
+<h1>digidaw — wireframe (mobile 375)</h1>
+<p class="lead">Alur: Onboarding → Belajar (jalur pelajaran gaya Duolingo) → Pelajaran 4 soal → Hasil. Tab lain: Nabung, Uang Saku, Profil. Navigasi bawah selalu terlihat (pola aplikasi).</p>
+<div class="row wrap">
+  <div class="ph"><h2>Layar: Onboarding</h2>
+    <div class="b s" style="height:120px">Logo + 1 kalimat: belajar atur uang 5 menit sehari</div>
+    <div class="b">Input nama panggilan</div>
+    <div class="b">Uang saku per minggu (opsional)</div>
+    <div class="b">Target harian: 10 / 20 / 30 XP (segmented)</div>
+    <div class="b dark" style="margin-top:auto;height:46px">Mulai belajar</div>
+  </div>
+  <div class="ph"><h2>Layar: Belajar (home)</h2>
+    <div class="b s" style="height:44px;border-radius:22px">Logo · 🔥 streak · ⚡ XP</div>
+    <div class="b" style="height:64px">Target harian: meter XP hari ini</div>
+    <div class="b dark" style="height:56px">Unit aktif: judul + jumlah pelajaran</div>
+    <div class="path"><div class="dot dark">✓</div><div class="dot dark" style="margin-left:60px">✓</div><div class="dot" style="border-color:#e4491f;margin-left:20px">Mulai</div><div class="dot" style="margin-left:-60px">🔒</div></div>
+    <div class="b nav s">Belajar · Nabung · Uang saku · Profil</div>
+  </div>
+  <div class="ph"><h2>Layar: Pelajaran</h2>
+    <div class="b s" style="height:30px">✕ · progress bar 1/4</div>
+    <div class="b" style="height:90px">Pertanyaan</div>
+    <div class="b">Pilihan A</div><div class="b">Pilihan B</div><div class="b">Pilihan C</div>
+    <div class="b s" style="margin-top:auto;height:90px">Sheet umpan balik: benar/kurang tepat + penjelasan singkat</div>
+    <div class="b dark" style="height:46px">Cek / Lanjut</div>
+  </div>
+  <div class="ph"><h2>Layar: Hasil</h2>
+    <div class="b s" style="height:100px">Pelajaran selesai!</div>
+    <div style="display:grid;grid-template-columns:1fr 1fr;gap:8px"><div class="b dark" style="height:100px">+XP (tile oranye)</div><div class="b" style="height:100px">Akurasi %</div><div class="b" style="height:100px">Streak</div><div class="b" style="height:100px">Target harian</div></div>
+    <div class="b dark" style="margin-top:auto;height:46px">Lanjut</div>
+  </div>
+  <div class="ph"><h2>Layar: Nabung</h2>
+    <div class="b dark" style="height:150px">Total tabungan Rp + tombol Tambah / Target baru</div>
+    <div class="b" style="height:80px">Hari nabung minggu ini (7 pil hari)</div>
+    <div style="display:grid;grid-template-columns:1fr 1fr;gap:8px"><div class="b" style="height:90px">Target 1 + progress</div><div class="b" style="height:90px">Target 2 + progress</div></div>
+    <div class="b nav s">Belajar · Nabung · Uang saku · Profil</div>
+  </div>
+  <div class="ph"><h2>Layar: Uang saku</h2>
+    <div class="b" style="height:80px">Meter: terpakai X dari uang saku minggu ini</div>
+    <div class="b" style="height:44px">Kebutuhan | Keinginan (segmented)</div>
+    <div class="b" style="height:44px">Nama + jumlah + Catat</div>
+    <div class="b" style="flex:1">Daftar catatan minggu ini</div>
+    <div class="b nav s">Belajar · Nabung · Uang saku · Profil</div>
+  </div>
+  <div class="ph"><h2>Layar: Profil</h2>
+    <div class="b s" style="height:50px">Nama</div>
+    <div style="display:grid;grid-template-columns:1fr 1fr;gap:8px"><div class="b dark" style="height:90px">Streak</div><div class="b" style="height:90px">Total XP</div><div class="b" style="height:90px">Pelajaran</div><div class="b" style="height:90px">Tabungan</div></div>
+    <div class="b" style="height:90px">Lencana</div>
+    <div class="b" style="height:60px">Pengaturan: target harian, uang saku, reset</div>
+    <div class="b nav s">Belajar · Nabung · Uang saku · Profil</div>
+  </div>
+</div>
+<ul>
+<li>Diambil dari Duolingo: jalur pelajaran bertahap, pelajaran pendek (4 soal), umpan balik langsung + penjelasan, XP, streak, target harian, lencana.</li>
+<li>Sengaja tidak dipakai: nyawa/hearts (bikin takut salah), liga/peringkat dengan pengguna lain (tidak ada pengguna nyata, dan memicu tekanan), toko gems/berlangganan.</li>
+<li>Streak tidak menghukum: kalau bolong, mulai lagi tanpa pesan menyalahkan.</li>
+</ul>
+</body></html>

@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<link rel="icon" href="assets/mascots/dawi-happy.webp">
+<title>digidaw — belajar atur uang</title>
+<meta name="description" content="digidaw: belajar literasi keuangan 5 menit sehari untuk pelajar SMA. Pelajaran singkat, target nabung, dan catatan uang saku.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@600;700;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="vendor/snappy-slider/component.css">
+<link rel="stylesheet" href="vendor/accordion/component.css">
+<link rel="stylesheet" href="app.css?v=16">
+<link rel="stylesheet" href="motion.css?v=16">
+<script src="https://unpkg.com/lucide@0.460.0/dist/umd/lucide.min.js" defer></script>
+<script src="vendor/snappy-slider/component.js" defer></script>
+<script src="lessons.js?v=16" defer></script>
+<script src="characters.js?v=16" defer></script>
+<script src="app.js?v=16" defer></script>
+</head>
+<body>
+<main class="app" id="app" aria-live="polite"></main>
+<nav class="vx-rail" id="nav" aria-label="Menu utama" hidden>
+  <span class="rail-logo"><img src="assets/mascots/dawi-happy.webp" width="44" height="44" alt=""><b>digidaw</b></span>
+  <button data-tab="learn" class="on" aria-current="page" aria-label="Belajar"><svg class="nv" viewBox="0 0 32 32" aria-hidden="true"><path d="M5 15.5 16 6l11 9.5V27a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2Z" fill="#ffc800"/><path d="M5 27h22v0a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2Z" fill="#e5a000"/><path d="M2.6 15.2 16 3.8l13.4 11.4a1.6 1.6 0 0 1-2.1 2.4L16 8 4.7 17.6a1.6 1.6 0 0 1-2.1-2.4Z" fill="#ff4b4b"/><rect x="12.5" y="18" width="7" height="11" rx="2" fill="#ff7a45"/><circle cx="18" cy="23.6" r=".9" fill="#ffc800"/></svg><span class="lbl">Belajar</span></button>
+  <button data-tab="save" aria-label="Nabung"><svg class="nv" viewBox="0 0 32 32" aria-hidden="true"><path d="M8 9.5 6.5 4.8c2.6-.2 4.6.8 5.8 2.5Z" fill="#ff5c8d"/><ellipse cx="16" cy="17.5" rx="11.5" ry="9.5" fill="#ff86ad"/><path d="M8.5 25.5h4v3a1.5 1.5 0 0 1-1.5 1.5h-1a1.5 1.5 0 0 1-1.5-1.5Zm11 0h4v3a1.5 1.5 0 0 1-1.5 1.5h-1a1.5 1.5 0 0 1-1.5-1.5Z" fill="#ff5c8d"/><rect x="13" y="8.6" width="7" height="2.4" rx="1.2" fill="#c2306a"/><ellipse cx="25.6" cy="18.5" rx="3.2" ry="2.6" fill="#ffb3cb"/><circle cx="12" cy="15.5" r="1.5" fill="#4b2a35"/><ellipse cx="12.5" cy="11.5" rx="3" ry="1.4" fill="#ffc2d5"/></svg><span class="lbl">Nabung</span></button>
+  <button data-tab="spend" aria-label="Uang saku"><svg class="nv" viewBox="0 0 32 32" aria-hidden="true"><rect x="7" y="3.5" width="14" height="10" rx="2" fill="#ffc800" transform="rotate(-10 14 8.5)"/><rect x="3" y="9" width="26" height="19" rx="5" fill="#00c2a8"/><path d="M3 14a5 5 0 0 1 5-5h16a5 5 0 0 1 5 5v1.5H3Z" fill="#00a892"/><rect x="18.5" y="15.5" width="10.5" height="7" rx="3.5" fill="#009b86"/><circle cx="22.5" cy="19" r="1.6" fill="#ffc800"/></svg><span class="lbl">Uang saku</span></button>
+  <button data-tab="tools" aria-label="Alat"><svg class="nv" viewBox="0 0 32 32" aria-hidden="true"><path d="M16 2.5 27 6.5v8.5c0 7-4.7 12-11 14.5C9.7 27 5 22 5 15V6.5Z" fill="#a46bff"/><path d="M16 2.5 27 6.5v8.5c0 7-4.7 12-11 14.5Z" fill="#8c4fff"/><path d="m10.5 15.8 3.8 3.8 7.4-7.6" fill="none" stroke="#fff" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="lbl">Alat</span></button>
+  <button data-tab="me" aria-label="Profil"><img class="nv ava-nv" src="assets/mascots/dawi-wink.webp" width="32" height="32" alt=""><span class="lbl">Profil</span></button>
+</nav>
+<div id="sheet"></div>
+<div class="toast" id="toast" role="status"></div>
+</body>
+</html>

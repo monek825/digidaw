@@ -1,0 +1,35 @@
+/*
+Questions before a visit
+Source: /Users/Shared/second-brain/memory/prompt-accordion.md
+Paste: see snippet.html for the complete minimal markup and local stylesheet/script tags.
+Paste snippet (component markup only; no demo-page shell):
+<link rel="stylesheet" href="component.css">
+<section class="c-accordion" data-c-accordion aria-label="Service questions">
+<details name="service-questions"><summary>How long does a cleaning visit take?<span aria-hidden="true">⌄</span></summary><div><p>Allow about 45 minutes per wall-mounted AC unit. The technician cleans the filters, coil and drain, then checks airflow.</p></div></details>
+<details name="service-questions"><summary>What should I prepare before the visit?<span aria-hidden="true">⌄</span></summary><div><p>Clear the area below the indoor unit and leave access to the outdoor unit. Keep pets away from the work area.</p></div></details>
+<details name="service-questions"><summary>Can I book several units together?<span aria-hidden="true">⌄</span></summary><div><p>Yes. Tell the technician how many units you have so enough time can be set aside for the visit.</p></div></details>
+</section>
+Data attributes: Only the root marker. Use a unique details name per independent accordion group.
+Mobile/touch: Native tap disclosure; full-width summary target.
+Keyboard: Tab to summary, Enter/Space toggles it. Native details exposes expanded state.
+Reduced motion: static composition; controls remain fully usable, transitions disabled.
+Lifecycle: native HTML/CSS; no script, listeners or observers to clean up.
+*/
+.c-accordion{box-sizing:border-box;min-width:0;max-width:100%;color:var(--ink,#111);font-family:var(--display,system-ui);line-height:1.5}
+.c-accordion *,.c-accordion *::before,.c-accordion *::after{box-sizing:border-box}
+.c-accordion img{display:block;max-width:100%}
+.c-accordion button,.c-accordion input{font:inherit;color:inherit}
+.c-accordion button{cursor:pointer}
+.c-accordion [hidden]{display:none!important}
+.c-accordion :focus-visible{outline:2px solid var(--accent,#3ba3ef);outline-offset:4px}
+.c-accordion{max-width:760px;border-top:1px solid #d5d7d7}
+.c-accordion details{border-bottom:1px solid #d5d7d7;interpolate-size:allow-keywords}
+.c-accordion summary{display:flex;align-items:center;justify-content:space-between;gap:24px;list-style:none;cursor:pointer;padding:24px 0;font-size:20px;font-weight:500;line-height:1.35}
+.c-accordion summary::-webkit-details-marker{display:none}
+.c-accordion summary span{font-size:22px;transition:transform .35s var(--ease,cubic-bezier(.16,1,.3,1))}
+.c-accordion details[open] summary span{transform:rotate(180deg)}
+.c-accordion details::details-content{height:0;overflow:hidden;transition:height .4s var(--ease,cubic-bezier(.16,1,.3,1)),content-visibility .4s;transition-behavior:allow-discrete}
+.c-accordion details[open]::details-content{height:auto}
+.c-accordion p{padding:0 48px 24px 0;margin:0;color:#4b5159;font-size:16px;line-height:1.6;max-width:44em}
+@media(max-width:600px){.c-accordion summary{font-size:18px}.c-accordion p{padding-right:12px}}
+@media(prefers-reduced-motion:reduce){.c-accordion,.c-accordion *,.c-accordion *::before,.c-accordion *::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}

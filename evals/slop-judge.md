@@ -1,0 +1,49 @@
+# Slop judge — digidaw — 2026-11-20 (round 6: mascot crops, path icons, chests, sticky banner, laptop layout)
+Target: http://localhost:4192/ · Industry: edu / financial-literacy app (SMA, phone-first + laptop) · Follows: Duolingo web /learn visual language (design/reference-map.md), user-made character sheets
+Verdict: FAIL (no hard fails, but two sections at 3 and an average of 3.67, under the 3.75 floor. The fixes are small and px-level, so the next run can reach PASS WITH LIMITATIONS)
+
+Scope: the Belajar screen at 1440 and 375, plus the desktop right column. Seeded `digidaw:v1` (Raka, 62 XP, 0-0..0-2 + 1-0 done, goal Sepatu 120k/500k) through a Playwright init script wrapped around `capture.py`. Extra real-wheel scroll shots: `scroll-{500,1100,1800}-{1440,375}.png`. One real chest click: `chest-click-1440.png` (chest opens, +5 XP, Misi harian goes to 5/20, toast shows). Hover on the current node: `hover-cur-1440.png`. The `sec-NN` crops are distorted by sticky elements, because full-page clipping repeats the sticky rail, stats and banner. The judgement uses the viewport and scroll shots.
+
+## Hard fails
+- none. Measured: no eyebrows, `maskFades` false, no gradients or gradient text, 0 slop phrases, no emoji text, no uniform card grids, no stars or big numbers, no placeholder media, `overflowX` false at 375, `reducedMotionRule` true, `transitionAllCount` 0, first Tab focus has a 3px solid outline.
+- Warning (seen): the coin mascot Dawi (`dawi-*.webp`) reads as a stock 😆 / 😳 emoji at 48–96px. It has no rim, no Rp mark and no limbs in the cheer/face crops. It is not a hard fail because it is an owned image, but it is the closest thing on the page to "emoji as icon".
+- Warning (logic, not visual): seed `streak:3` with `lastActive:""` shows streak **0** with a greyed flame. Check that this is intended and not a reset bug.
+- Note: the hover probe measured 0/6 changes. The node hover is only `filter:brightness(1.07)` plus a sheen shift, too faint to see or measure. The KAMUS button, chest and mascot have no hover state at all.
+
+## Sections
+| # | section | score | strongest | weakest (px-level) | fix → source |
+|---|---|---|---|---|---|
+| 1 | Left rail (≥1024) | 4 | Quiet chrome, real pig wordmark, 2px-bordered active tile, 14px tracked caps like the reference | Active state is **blue** (#ddf4ff / #84d8ff) while the phone bottom nav's active tab is **orange**. The two breakpoints disagree on the brand colour | Use `--brand-l` / `--brand` border for `.vx-rail button.on` so it matches the phone tab (token source: digidaw `--brand*`, Duolingo-style DESIGN.md pattern `~/design-library/_shared/design-md/refero/INDEX.md` → pick the playful/consumer entry for state-colour rules) |
+| 2 | Stats row (1440) / top bar (375) | 4 | Flame / bolt / avatar trio. Yellow XP is semantic | 1440: three items spread `space-between` over 370px (x≈1000 / 1135 / 1310), so they float with no container and do not line up with the card's 18px inner padding. The streak "0" flame at #afafaf looks disabled | Left-align the trio with 24px gaps, inset 18px to match the card padding. Show the streak in orange when > 0 (verify the streak logic) |
+| 3 | Unit banner (sticky) | 4 | Solid per-unit colour, 4px darker bottom edge, ghost KAMUS button. Sticks and hands off cleanly (scroll-1100, scroll-1800). The reference does this, so the sticky rule is satisfied | White 17px/700 subtitle on #58cc02 ≈ **2.1:1** and on #ff7a45 ≈ 2.6:1, below 3:1 even for bold text. KAMUS has no hover | Darken the banner fills one step (`--green-d` #58a700 ≈ 3.0:1, `--brand-d` #e0561c ≈ 3.5:1) or set the subtitle weight to 800 at 18px with the fill darkened. KAMUS hover: Kinetics "fill" button state (`~/design-library/_shared/sources/kinetics/INDEX.md`) |
+| 4 | Path (nodes, chest, unit mascots) | **3** | Star / book / dumbbell icons read at a glance. The progress ring plus LANJUT callout on the current node. The chest has closed/ready/open states that work (real click → open lid, +5 XP, mission bar updates). Pig, wallet and padlock mascots are distinctive full-body figures | (a) 375 fold: the jump FAB (x303–358, y662–718) covers the end of the label "Harga bisa naik". (b) 1440: the "Peti terbuka! +5 XP" toast (bottom 32px) sits on top of the jump FAB (bottom 24px), x≈760–935 y≈822–868. (c) Unit 1's mascot is Dawi-as-emoji, the weakest character on the first screen. (d) Locked labels #afafaf on white ≈ 2.3:1. (e) The zigzag swings only ±80px inside a 592px column, leaving ~190px of empty space each side at 1440 | (a) hide `.jump` while its rect intersects a `.node-wrap` label, or move it to `bottom:calc(96px + 16px)` on phone and give the path `padding-right:64px`. (b) toast `bottom:96px` on ≥1024 or place it above the FAB. (c) use `dawi-body.webp` (with limbs) beside the path, or put Koko on Unit 1. Ask the user to add a coin rim / Rp emboss to Dawi's sheet. (d) locked label → `--mut` #777. (e) node offsets ×1.5 at ≥1024 (Duolingo's path swings ~±110px) |
+| 5 | Right column cards (≥1024) | 4 | Three purposeful cards (goal progress with real seed numbers, pinjol check, daily mission), each with a mascot. Sticky column as on the reference | "Misi harian" and "Kumpulkan 20 XP hari ini" are both h3 20px/900, so the card has two equal headings and no hierarchy. The "0 / 20" label is ~11px inside a 16px track. Mascot crops differ per card (Koko head only, Gembok full body, Dawi face) | Make the mission line 16px/800 body text, not an h3. Use 13px/800 for the track label. Pick one crop rule for card art (all `-happy` head crops at 64px) |
+| 6 | Kamus uang accordion (bottom of path) | **3** | Real glossary terms (Anggaran, Inflasi, OJK, LPS). It closes the path with something useful | It reads as a stock shadcn accordion: 1px dividers inside a 2px box, ~10px chevrons, 17px rows, no icon, colour or mascot. It does not match the 3D-button language used everywhere else. The heading "Kamus uang" has nothing tying it to the KAMUS buttons on the banners | Restyle each term as a 2px-bordered tile with a 4px bottom edge (the same `.vx-btn.ghost` depth) and a coloured unit dot, or link each banner's KAMUS to its terms. Structure: Kage `search_designs "glossary / faq list"` (structure only, restyle to tokens). Interaction: MicroKit accordion/expand state (`~/design-library/_shared/sources/microkit/INDEX.md`) |
+
+Average 22/6 = **3.67**. Two 3s (path, Kamus). Fixing either one to a 4 gives 3.83 and PASS WITH LIMITATIONS.
+
+## Cross-cutting
+| axis | score | evidence |
+|---|---|---|
+| typography | 4 | Nunito only (`fontFamilies` = [Nunito]). Deliberate as a stand-in for a rounded display face. Strong weight contrast (900 titles, 800 buttons, 700 body). Hierarchy is flat inside the Misi harian card |
+| colour | 4 | Semantic per-unit colours (orange / green / blue / purple), yellow XP, grey locked state. Rail-blue vs tab-orange mismatch. White-on-green banner contrast is about 2.1:1 |
+| imagery (mascots) | 4 | The pig, wallet and padlock are owned, distinct and clean at 320px source. Dawi the coin reads as an emoji, and it is the face on both the first path screen and the mission card |
+| copy voice | 4 | Short, specific Indonesian ("Ditawari pinjol? Cek dulu lewat 8 pertanyaan singkat sebelum percaya", "Harga bisa naik", "Dana darurat mini"). No slop phrases |
+| interaction & motion | 3 | Press-down `:active` on nodes, chest and buttons. Chest open and +XP toast work. Current node bobs (it never settles, so Playwright needed `force` to hover it). Reduced motion honoured, focus visible. Hover states are nearly absent on desktop (0/6 measured): the KAMUS button, chest and mascot have none, and the node brightness change is 1.07 |
+| radius / depth | 4 | A deliberate system: 16px cards and banners, 50% nodes, 14px icon tiles, 4–7px solid bottom edges. The Kamus accordion is the one part outside it |
+| responsive 375 | 4 | Recomposed, not shrunk: mission card on top, icon-only KAMUS, bottom tab bar, no overflow. The FAB-on-label collision is visible on the first screen |
+
+## Page questions
+1. Blind board test: the Supahero / Minimal Gallery boards are marketing heroes, so this test does not fit an app screen. The fair bar is duolingo.com/learn. Against that it does not look like the odd one out at 1440, apart from the FAB/toast collision and the Kamus block.
+2. Template family: it resembles nothing in `supahero-tierC-template-family.jpg` and nothing in the slop fixture. The one template-looking block is the Kamus accordion (shadcn default).
+3. Swap test: swap in Duolingo's logo and owl and most of the screen would pass as Duolingo. That is by the user's brief, so the identity rests on the mascot cast, the orange brand colour and the Indonesian money content.
+4. One remembered decision: the per-unit mascot beside the path (piggy bank Koko next to "Jago nabung", angry padlock Gembok next to "Uang digital aman"). That pairing is specific to digidaw.
+5. Proof honesty: no testimonials, ratings, counts or logos. Money figures come from the seeded user state (Rp120.000 / Rp500.000, 20 XP goal). Clean.
+
+## Top fixes (in order)
+1. Path at 375 and 1440: stop the jump FAB covering node labels, and move the desktop toast off the FAB (Section 4 a/b).
+2. Kamus uang: restyle it into the 3D tile language or tie it to the banner KAMUS buttons (Section 6).
+3. Replace Dawi beside Unit 1 and in the mission card with a mascot crop that cannot be mistaken for an emoji (Section 4c), then add real hover states on the KAMUS button, chest and nodes (cross-cutting interaction).
+
+## Evidence
+Shots: evals/slop-judge-shots/ (fold-*, full-*, sec-*, scroll-*, chest-click-1440, hover-cur-1440, signals.json) · compared against: boards/supahero-tierA.jpg, boards/supahero-tierC-template-family.jpg (marketing boards: taste reference only for an app screen), Duolingo web /learn as described in design/reference-map.md · DESIGN.md/kit: none. Own tokens in app.css `:root`

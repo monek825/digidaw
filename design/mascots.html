@@ -1,0 +1,4 @@
+<!doctype html><html lang="id"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>digidaw — maskot</title>
+<style>body{margin:0;padding:20px 16px;font:15px Nunito,system-ui,sans-serif;background:#fff;color:#3c3c3c}h2{margin:18px 0 4px}p{margin:0 0 8px;color:#777}.row{display:flex;flex-wrap:wrap;gap:8px}.c{border:2px solid #e5e5e5;border-radius:16px;padding:6px;text-align:center;font-size:12px;color:#777}</style>
+<script src="../characters.js"></script></head><body><div id="o"></div>
+<script>const E=['happy','think','cheer','oops','wink'];document.getElementById('o').innerHTML=Object.entries(MASCOTS).map(([k,m])=>`<h2>${m.name}</h2><p>${m.who}</p><div class="row">${E.map(e=>`<div class="c">${mascot(k,e,140)}<br>${e}</div>`).join('')}</div>`).join('')</script></body></html>

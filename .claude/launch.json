@@ -1,0 +1,1 @@
+{"version":"0.0.1","configurations":[{"name":"digidaw","runtimeExecutable":"python3","runtimeArgs":["-m","http.server","4192","--directory","/Users/brayden/Documents/digidaw"],"port":4192}]}
