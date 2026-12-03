@@ -47,7 +47,7 @@
   }
 
   /* ---------- derived ---------- */
-  const lessonKey = (u, l) => `${u}-${l}`;
+  const lessonKey = (u, l) => UNITS[u].lessons[l].id || `${u}-${l}`;
   const flat = () => UNITS.flatMap((u, ui) => u.lessons.map((l, li) => ({ ui, li, key: lessonKey(ui, li), title: l.title })));
   const nextLesson = () => flat().find(x => !S.done[x.key]);
   const streakNow = () => (S.lastActive === today() || S.lastActive === daysAgo(1)) ? S.streak : 0;
@@ -91,7 +91,7 @@
   /* ---------- Belajar ---------- */
   /* Node types (Duolingo-style path): star = latihan biasa, book = cerita, dumbbell = latihan berat */
   const NODE_ICON = ['star', 'book-open', 'dumbbell'];
-  const NODE_NAME = ['Latihan', 'Cerita', 'Latihan berat'];
+  const NODE_NAME = ['Latihan', 'Kasus', 'Latihan berat'];
   const CHEST = (st) => {
     const c = st === 'lock' ? ['#dfe5e8', '#c4cdd2', '#a3aeb5', '#f1f4f5'] : ['#ffc800', '#e5a000', '#b07400', '#fff3b0'];
     return `<svg viewBox="0 0 100 92" width="96" height="88" aria-hidden="true">
@@ -125,7 +125,7 @@
       const sign = ui % 2 ? -1 : 1;
       const nodes = u.lessons.map((l, li) => {
         const k = lessonKey(ui, li), done = !!S.done[k], cur = nxt && nxt.key === k, lock = !done && !cur;
-        const type = li % 3;
+        const type = ({ practice: 0, story: 1, hard: 2 })[l.type] ?? li % 3;
         const icon = done && type === 0 ? 'check' : NODE_ICON[type];
         const p = doneCount / u.lessons.length;
         const pop = lock
@@ -237,12 +237,25 @@
   }
 
   function startLesson(key) {
-    const [ui, li] = key.split('-').map(Number);
+    const { ui, li } = flat().find(x => x.key === key);
     const L = UNITS[ui].lessons[li];
     const who = UNIT_MASCOT[ui];
-    const st = { queue: L.qs.map((_, i) => i), total: L.qs.length, right: 0, firstTry: 0, missed: new Set(), sel: null, checked: false };
+    const st = { queue: L.qs.map((_, i) => i), total: L.qs.length, right: 0, firstTry: 0, missed: new Set(), sel: null, checked: false, intro: !!L.story };
     const sheet = $('#sheet');
+    const facts = () => (L.facts || []).map(([k, v]) => `<div><span>${esc(k)}</span><b>${esc(v)}</b></div>`).join('');
     const draw = () => {
+      if (st.intro) {
+        sheet.innerHTML = `<div class="sheet" role="dialog" aria-modal="true" aria-label="${esc(L.title)}"><div class="sheet-in">
+          <div class="lesson-top"><button class="x" data-close aria-label="Keluar"><i data-lucide="x"></i></button>
+            <div class="vx-track ok"><i style="width:0%"></i></div></div>
+          <h2 class="lesson-h">${esc(L.title)}</h2>
+          <div class="case">${M(L.who || who, 'think', 96, 'idle')}
+            <div class="case-lines">${L.story.map((t, i) => `<p class="bubble" style="--i:${i}">${esc(t)}</p>`).join('')}</div></div>
+          <div class="facts c${ui}">${facts()}</div>
+          <div class="lfoot"><button class="vx-btn full green" data-go>Analisis kasus</button></div></div></div>`;
+        icons(); $('[data-go]', sheet).focus({ preventScroll: true });
+        return;
+      }
       const q = L.qs[st.queue[0]];
       const correct = st.checked && st.sel === q.a;
       const face = !st.checked ? 'think' : correct ? 'cheer' : 'oops';
@@ -251,6 +264,7 @@
           <div class="vx-track ok" role="progressbar" aria-valuemin="0" aria-valuemax="${st.total}" aria-valuenow="${st.right}"><i style="width:${st.right / st.total * 100}%"></i></div></div>
         <h2 class="lesson-h">${esc(L.title)}</h2>
         <div class="opts">
+          ${L.story ? `<details class="case-mini"><summary>Lihat kasus lagi</summary><div class="facts c${ui}">${facts()}</div></details>` : ''}
           <div class="say">${M(who, face, 128, 'idle')}<p class="bubble">${esc(q.q)}</p></div>
           ${q.o.map((o, i) => {
             let c = st.sel === i ? ' sel' : '';
@@ -266,6 +280,7 @@
     };
     const pick = i => { if (st.checked) return; st.sel = i; draw(); };
     const go = () => {
+      if (st.intro) { st.intro = false; draw(); return; }
       if (st.sel === null) return;
       const qi = st.queue[0];
       if (!st.checked) {
@@ -315,7 +330,7 @@
     };
     document.body.style.overflow = 'hidden';
     draw();
-    $('.opt', sheet).focus({ preventScroll: true });
+    $('.opt', sheet)?.focus({ preventScroll: true });
   }
 
   function countUp(el) {
